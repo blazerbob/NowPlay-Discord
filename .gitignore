@@ -1,0 +1,6 @@
+﻿_work/
+upstream/
+vibe/
+*.exe
+obj/
+bin/
